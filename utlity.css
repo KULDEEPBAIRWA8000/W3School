@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Freckle+Face&display=swap');
+
+
+ul{
+    display: flex;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.tagnamecolor {
+    color: #ff9999 /*red*/ !important;
+}
+
+.tagcolor {
+    color: #88ccbb /*green2*/ !important;
+}
+
+ .cssselectorcolor {
+    color: #ff9999 /*red*/ !important;
+}
+
+ .csspropertycolor {
+    color: #c5a5c5 /*purple*/ !important;
+}
+
+.csspropertyvaluecolor {
+    color: #88c999 /*green*/ !important;
+}
+
+.cssdelimitercolor {
+    color: white !important;
+}
+
+ .tagcolor {
+    color: #88ccbb /*green2*/ !important;
+}
+
+.attributecolor {
+    color: #c5a5c5 /*purple*/ !important;
+}
+
+.attributevaluecolor {
+    color: #88c999 /*green*/ !important;
+}
+
+.jsstringcolor {
+    color: #88c999 /*green*/ !important;
+}
+.mediumblue,
+.jspropertycolor {
+    color: white !important;
+}
+
+.darktheme .jscolor {
+    color: white !important;
+}
+
+.jskeywordcolor {
+    color: #c5a5c5 /*purple*/ !important;
+}
+ .jspropertycolor {
+    color: white !important;
+}
+
+
+
